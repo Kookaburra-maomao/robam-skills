@@ -21,7 +21,11 @@ Use Chinese by default unless the user requests another language. Keep wording c
 
 ## Required Companion Skills
 
-When the task reaches visual generation, use the `imagegen` skill if available. Read its `SKILL.md` before calling image generation.
+When the task reaches visual generation, first check whether an `imagegen` skill is available in the current session's available skills list.
+
+- If `imagegen` is available, use that skill through the normal skill mechanism and read its `SKILL.md` before generating images.
+- Do not reference a machine-specific skill path such as `/Users/.../imagegen/SKILL.md` in user-facing prompts or reusable instructions.
+- If `imagegen` is not available, tell the user that visual collage generation needs an image generation skill, then ask whether to continue with a text-only visual direction, install/enable an image generation skill, or create the PPT directly with the `presentations` skill.
 
 When the task reaches final PPT creation, use the `presentations` skill if available. Read its `SKILL.md` before building or editing a PPTX.
 
@@ -105,7 +109,7 @@ Use `imagegen` to create three different PPT collage schemes based on the approv
 Use this prompt intent, adapted to the actual deck:
 
 ```text
-请基于ppt 大纲 和 逐页内容 。调用 [$imagegen](/Users/zhangyumou/.codex/skills/.system/imagegen/SKILL.md) 生成3版不同视觉风格的ppt 拼图方案
+请基于ppt 大纲 和 逐页内容，先检查当前会话是否有可用的 `imagegen` 技能。如果有，请使用 `imagegen` 技能生成3版不同视觉风格的ppt 拼图方案；如果没有，请先告知用户需要启用图片生成能力。
 任务目标
 请根据这套ppt 主题，行业属性、内容密度、受众场景和叙事风格，自行选择3种最合适的视觉方向。并生成一张完整拼图。方便我比较整体风格。 页面节奏和高级感
 输出要求：
@@ -157,7 +161,7 @@ Use `imagegen` to generate one high-resolution 16:9 visual draft per slide. Gene
 Use this prompt intent, adapted to the selected style and approved outline:
 
 ```text
-请基于 用户选择的第N种风格 调用 [$imagegen](/Users/zhangyumou/.codex/skills/.system/imagegen/SKILL.md) 将拼图中的每一页 依次扩展生成独立高清的16:9 单页ppt视觉稿
+请基于 用户选择的第N种风格，先检查当前会话是否有可用的 `imagegen` 技能。如果有，请使用 `imagegen` 技能将拼图中的每一页依次扩展生成独立高清的16:9 单页ppt视觉稿；如果没有，请先告知用户需要启用图片生成能力。
 任务目标：
 这一步不是重新设计，也不是重新写内容，更不是在原图上裁剪，而是把已选定拼图的多页ppt 视觉方案 生成逐页高清单页图、拼图是视觉风格、版式、内容结构、页面顺序的母版，请严格参考拼图逐页还原
 核心要求：
