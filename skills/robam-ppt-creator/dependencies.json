@@ -1,0 +1,11 @@
+{
+  "system": [
+    "git",
+    "node",
+    "npm"
+  ],
+  "npm": [],
+  "python": [],
+  "mcp": [],
+  "env": []
+}

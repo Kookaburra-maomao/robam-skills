@@ -1,0 +1,21 @@
+{
+  "id": "robam-ppt-creator",
+  "name": "ROBAM PPT Creator",
+  "description": "三阶段创建高质量 PPT：先收集需求并生成可 review 的逐页大纲，再用 imagegen 生成三版视觉风格拼图，最后按选定风格扩展单页视觉稿并产出最终 PPT。适用于 PPT 大纲、逐页内容、视觉建议、风格拼图、imagegen 美化 PPT、可编辑 PPT、商业汇报 PPT 等场景。",
+  "category": "效率工具",
+  "tags": [
+    "PPT",
+    "imagegen",
+    "演示设计",
+    "视觉美化",
+    "商业汇报"
+  ],
+  "author": {
+    "name": "张宇谋",
+    "employeeId": "261094",
+    "github": "Kookaburra-maomao"
+  },
+  "version": "0.1.0",
+  "codexCompatibility": ">=1.0.0",
+  "entry": "SKILL.md"
+}
