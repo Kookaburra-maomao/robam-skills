@@ -1,0 +1,11 @@
+{
+  "id": "robam-oa",
+  "name": "老板OA流程专家",
+  "description": "在老板OA办理项目预算费用申请、项目报销、会议室申请和公费培训，支持PDF发票识别、后8位批量检索、缺项收集和实际提交核验。",
+  "category": "办公自动化",
+  "tags": ["老板OA", "项目预算", "费用申请", "项目报销", "费用结算", "发票检索", "会议室", "公费培训", "Codex", "WorkBuddy"],
+  "author": {"name": "ROBAM"},
+  "version": "1.0.0",
+  "codexCompatibility": ">=1.0.0",
+  "entry": "SKILL.md"
+}

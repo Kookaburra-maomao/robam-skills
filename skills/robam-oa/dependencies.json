@@ -1,0 +1,11 @@
+{
+  "system": [],
+  "npm": [],
+  "python": [],
+  "mcp": [],
+  "env": [],
+  "optional": {
+    "system": ["python3"],
+    "python": ["pdfplumber"]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "robam-oa",
+  "name": "老板OA流程专家",
+  "version": "1.0.0",
+  "released_at": "2026-12-08",
+  "min_python": "3.10",
+  "package": {
+    "url": "releases/robam-oa-1.0.0.zip",
+    "sha256": "ac86ecb1c67e14b98ba5534b26486ce2dcace60fdff44f799232edcfe506bd7f",
+    "bytes": 28616
+  },
+  "capabilities": [
+    {
+      "id": "project-budget",
+      "name": "项目预算费用申请：原因润色、工作计划匹配与金额核对",
+      "since": "1.0.0",
+      "released_at": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "project-reimbursement",
+      "name": "项目报销：本人项目选择、PDF发票提取与多票批量关联",
+      "since": "1.0.0",
+      "released_at": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "meeting-room",
+      "name": "会议室申请：时段占用核查与会议室优先顺序",
+      "since": "1.0.0",
+      "released_at": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "public-training",
+      "name": "公费培训申请：一次收齐日期、课程、地点、机构及总费用",
+      "since": "1.0.0",
+      "released_at": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "submission-receipt",
+      "name": "提交结果核验：读取请求编号与审批节点，防止重复提交",
+      "since": "1.0.0",
+      "released_at": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "agent-install",
+      "name": "Codex / WorkBuddy 安装检查、包校验与版本更新",
+      "since": "1.0.0",
+      "released_at": "2026-12-08",
+      "date": "2026-12-08"
+    }
+  ],
+  "changes": [
+    "抽取费用申请、项目报销、会议室、公费培训四项已实测流程。",
+    "申请人与收款人按当前任务和登录身份填写，移除历史个人票据及账户数据。",
+    "使用当前宿主可用的浏览器能力，支持一句话发起安装与版本检查。"
+  ],
+  "installation": {
+    "agent_protocol": "AGENT_INSTALL.md",
+    "bootstrap_script": "robam-oa-install.py",
+    "status_command": "doctor",
+    "install_command": "bootstrap"
+  }
+}

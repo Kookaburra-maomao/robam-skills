@@ -1,0 +1,4 @@
+interface:
+  display_name: "老板OA流程专家"
+  short_description: "办理老板OA经费申请、项目报销、会议室和公费培训，支持批量发票核验"
+  default_prompt: "使用 $robam-oa 帮我办理老板OA费用申请、项目报销、会议室或公费培训申请，补齐本次缺项后核验实际提交结果。"
